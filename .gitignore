@@ -1,0 +1,22 @@
+@"
+# Build files
+build/
+*.elf
+*.bin
+*.map
+*.o
+
+# IDE files
+.vscode/
+.vs/
+
+# Temp files
+*.log
+*.tmp
+*.bak
+
+# xpacks (это зависимости, их не нужно коммитить)
+xpacks/
+node_modules/
+package-lock.json
+"@ | Out-File -FilePath .gitignore -Encoding ASCII

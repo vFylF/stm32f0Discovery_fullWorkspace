@@ -1,0 +1,17 @@
+# Automatically detect text files and normalize them
+* text=auto
+
+# Explicitly specify for file types
+*.c text
+*.h text
+*.s text
+*.ld text
+Makefile text
+*.json text
+*.md text
+*.txt text
+
+# Binary files
+*.elf binary
+*.bin binary
+*.o binary
