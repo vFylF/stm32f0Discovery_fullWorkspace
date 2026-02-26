@@ -6,10 +6,6 @@ build/
 *.map
 *.o
 
-# IDE files
-.vscode/
-.vs/
-
 # Temp files
 *.log
 *.tmp
